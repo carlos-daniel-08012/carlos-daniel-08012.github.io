@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carlos Daniel de Andrade Almeida — Suporte Técnico N1/N2</title>
+<meta name="description" content="Site pessoal de Carlos Daniel de Andrade Almeida, profissional de suporte técnico N1/N2 de São José dos Campos/SP. Competências, experiência e formação em TI.">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1b33; --card:#13233f; --card2:#16294a;
+    --text:#e8eef7; --muted:#a9b8cf; --accent:#38bdf8; --accent2:#2563eb;
+    --ok:#34d399; --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 55%,#0a2a3a 100%);
+    color:var(--text);line-height:1.65;min-height:100vh;
+  }
+  a{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px 64px}
+  header{padding:72px 0 40px;text-align:center}
+  .avatar{
+    width:118px;height:118px;margin:0 auto 22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:42px;font-weight:700;letter-spacing:1px;color:#fff;
+    background:linear-gradient(135deg,var(--accent2),var(--accent));
+    box-shadow:0 14px 36px rgba(37,99,235,.45);border:3px solid rgba(255,255,255,.18);
+  }
+  h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin-bottom:10px}
+  .role{font-size:clamp(16px,2.6vw,20px);color:var(--accent);font-weight:600}
+  .place{color:var(--muted);margin-top:8px}
+  .buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  .btn{
+    display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;
+    text-decoration:none;transition:transform .15s ease,box-shadow .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;box-shadow:0 8px 22px rgba(37,99,235,.4)}
+  .btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1px solid rgba(255,255,255,.22)}
+  .status{
+    display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:7px 16px;
+    border-radius:999px;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.45);
+    color:#a7f3d0;font-size:14px;font-weight:600;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--ok)}
+  section{margin-top:44px}
+  h2{font-size:24px;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+  h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(56,189,248,.55),transparent)}
+  .card{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);
+    padding:26px;box-shadow:0 10px 28px rgba(0,0,0,.28);
+  }
+  .card p + p{margin-top:12px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .skill{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:22px;
+  }
+  .skill h3{font-size:17px;margin-bottom:8px}
+  .skill p{color:var(--muted);font-size:15px}
+  .icon{font-size:26px;display:block;margin-bottom:10px}
+  .timeline{display:grid;gap:16px}
+  .job{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid rgba(255,255,255,.09);border-left:4px solid var(--accent);
+    border-radius:var(--radius);padding:22px 26px;
+  }
+  .job h3{font-size:18px}
+  .job .when{color:var(--accent);font-size:14px;font-weight:600;margin:2px 0 8px}
+  .job p{color:var(--muted)}
+  ul.clean{list-style:none;display:grid;gap:12px}
+  ul.clean li{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px;
+  }
+  ul.clean strong{color:#fff}
+  ul.clean span{color:var(--muted)}
+  .cta{text-align:center;padding:38px 26px}
+  .cta p{color:var(--muted);max-width:560px;margin:10px auto 24px}
+  footer{text-align:center;color:var(--muted);font-size:14px;margin-top:56px}
+  @media (max-width:560px){header{padding-top:48px}.card,.job{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="avatar" aria-hidden="true">CD</div>
+    <h1>Carlos Daniel de Andrade Almeida</h1>
+    <p class="role">Suporte Técnico N1/N2 | PCD | Analista de TI Jr.</p>
+    <p class="place">📍 São José dos Campos/SP, Brasil</p>
+    <div>
+      <span class="status"><span class="dot"></span> Disponível para oportunidades em suporte de TI</span>
+    </div>
+    <nav class="buttons" aria-label="Links principais">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/carlos-daniel-de-andrade-almeida/" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/carlos-daniel-08012" target="_blank" rel="noopener">🐙 GitHub</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>💻 Sobre mim</h2>
+    <div class="card">
+      <p>Sou profissional em transição para a área de TI, com foco em <strong>suporte técnico N1/N2, help desk e service desk</strong>. Tenho experiência prática com atendimento e resolução de problemas de usuários, hardware, Windows, Office e impressoras, além de uma base sólida em planejamento de manutenção, indicadores, SLAs e organização operacional.</p>
+      <p>Meu objetivo é conquistar minha primeira oportunidade formal em TI e evoluir na área — com interesse especial por <strong>redes de computadores</strong>, caminho que quero seguir depois de consolidar a experiência em suporte.</p>
+      <p>Sou pessoa com deficiência (PCD) e possuo laudo médico disponível para apresentação em processos seletivos.</p>
+    </div>
+  </section>
+
+  <section id="competencias">
+    <h2>🛠️ Competências</h2>
+    <div class="skills">
+      <div class="skill"><span class="icon">🎧</span><h3>Suporte N1/N2</h3><p>Help desk, service desk e atendimento ao usuário com foco em resolver de verdade.</p></div>
+      <div class="skill"><span class="icon">🖥️</span><h3>Hardware</h3><p>Montagem, manutenção e diagnóstico de computadores.</p></div>
+      <div class="skill"><span class="icon">🪟</span><h3>Windows e Office</h3><p>Instalação, configuração e suporte. Excel intermediário.</p></div>
+      <div class="skill"><span class="icon">🖨️</span><h3>Impressoras</h3><p>Instalação, configuração e solução de problemas de impressão.</p></div>
+      <div class="skill"><span class="icon">🌐</span><h3>Redes</h3><p>Noções de redes e estudos em Cisco Networking.</p></div>
+      <div class="skill"><span class="icon">🐧</span><h3>Linux</h3><p>Noções básicas de uso e administração.</p></div>
+      <div class="skill"><span class="icon">🏢</span><h3>Sistemas corporativos</h3><p>Experiência com sistema baseado em Oracle e Prisma4.</p></div>
+      <div class="skill"><span class="icon">🗂️</span><h3>Planejamento</h3><p>Manutenção preventiva/corretiva, indicadores, SLAs, estoque e inventários.</p></div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2>💼 Experiência</h2>
+    <div class="timeline">
+      <article class="job">
+        <h3>Planejador de Manutenção — Manserv Facilities</h3>
+        <p class="when">2024 — atual</p>
+        <p>Planejamento de manutenção preventiva e corretiva, acompanhamento de indicadores e SLAs, contratos terceirizados, almoxarifado, estoque e inventários.</p>
+      </article>
+      <article class="job">
+        <h3>Auxiliar de Informática / Suporte N1 — Atacadão S.A.</h3>
+        <p class="when">2021 — 2023</p>
+        <p>Suporte técnico de primeiro nível aos usuários da loja, apoio com equipamentos e rotinas operacionais.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>🎓 Formação</h2>
+    <ul class="clean">
+      <li><strong>Técnico em Informática</strong> <span>— SENAC (2024)</span></li>
+      <li><strong>Análise e Desenvolvimento de Sistemas</strong> <span>— Anhanguera, em andamento (previsão: dez/2027)</span></li>
+      <li><strong>Gestão de Recursos Humanos</strong> <span>— Anhanguera, em andamento (previsão: 2027)</span></li>
+      <li><strong>Excel Intermediário</strong> <span>— SENAI (2020)</span></li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>📫 Contato</h2>
+    <div class="card cta">
+      <h3>Vamos conversar?</h3>
+      <p>Busco oportunidade CLT em suporte técnico, help desk ou service desk, com disponibilidade imediata. Aceito trabalho remoto e presencial/híbrido em São José dos Campos e região (Jacareí, Caçapava e Taubaté).</p>
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/carlos-daniel-de-andrade-almeida/" target="_blank" rel="noopener">Falar comigo no LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© Carlos Daniel de Andrade Almeida · São José dos Campos/SP</p>
+    <p><a href="https://www.linkedin.com/in/carlos-daniel-de-andrade-almeida/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/carlos-daniel-08012" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
